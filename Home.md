@@ -11,11 +11,15 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 3_Cliquer à droite sur le projet et créer un nouveau package , ici nommé **travailpkg2**.
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23625681/b36715be-02b2-11e7-9994-7a23d3d2cfda.png)
+
 4_Cliquez encore sur le bouton Next , l’écran suivant apparaît:
+
 ![](https://cloud.githubusercontent.com/assets/25416334/23625940/ac9a9728-02b3-11e7-874d-ebdf5bab2a1a.png)
 
 5_ Aprés avoir créer le package , il faut y créer deux classes :
+
 * Classe 1:Nommée MMM qui correspond au premier **service** de serveur et qui affiche un message "Présentation soap web service j2EE".
 * Classe 2:Nommée produitws qui correspond au deuxième **service** de serveur  ,responsable de sauvegarder un registre des produits avec leurs prix dans une structre de données ARRAYLIST.
+
  
 
