@@ -19,13 +19,15 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23625940/ac9a9728-02b3-11e7-874d-ebdf5bab2a1a.png)
 
-5_ Aprés avoir créer le package , il faut y créer deux classes :
+5_ **Aprés avoir créer le package , il faut y créer deux classes :**
 
 * Classe 1:Nommée MMM qui correspond au premier **service** de serveur et qui affiche un message "Présentation soap web service j2EE".
 * Classe 2:Nommée produitws qui correspond au deuxième **service** de serveur  ,responsable de sauvegarder un registre des produits avec leurs prix dans une structre de données ARRAYLIST.
 on obtient la configuration suivante:
 
-6_créer le service web:
+![](https://cloud.githubusercontent.com/assets/25416334/23627095/00b89c3e-02b8-11e7-8ed9-dc144204d658.png)
+
+6_**créer le service web:**
 ![](https://cloud.githubusercontent.com/assets/25416334/23627034/ba63806e-02b7-11e7-9cb8-b09161124fb6.png)
 
 8_Executer le service sur le serveur comme indique le shéma suivant:
