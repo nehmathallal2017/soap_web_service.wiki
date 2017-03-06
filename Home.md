@@ -15,6 +15,8 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 
 4_Cliquez encore sur le bouton Next , l’écran suivant apparaît:
 
+
+
 ![](https://cloud.githubusercontent.com/assets/25416334/23625940/ac9a9728-02b3-11e7-874d-ebdf5bab2a1a.png)
 
 5_ Aprés avoir créer le package , il faut y créer deux classes :
@@ -23,6 +25,6 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 * Classe 2:Nommée produitws qui correspond au deuxième **service** de serveur  ,responsable de sauvegarder un registre des produits avec leurs prix dans une structre de données ARRAYLIST.
 on obtient la configuration suivante:
 
-
- 
+8_Executer le service sur le serveur comme indique le shéma suivant:
+![](http://www.objis.com/formation-java/IMG/png/tuto5-img-13.png)
 
