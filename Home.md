@@ -12,3 +12,5 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23625681/b36715be-02b2-11e7-9994-7a23d3d2cfda.png)
 4_Cliquez encore sur le bouton Next , l’écran suivant apparaît:
+![](https://cloud.githubusercontent.com/assets/25416334/23625940/ac9a9728-02b3-11e7-874d-ebdf5bab2a1a.png)
+
