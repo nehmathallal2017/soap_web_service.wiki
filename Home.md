@@ -39,3 +39,6 @@ on obtient la configuration suivante:
 
 ![](http://www.objis.com/formation-java/IMG/png/tuto5-img-13.png)
 
+9_la page d'acceiul de TOMCAT s'affiche comme suit:
+![](https://cloud.githubusercontent.com/assets/25416334/23627325/0331da74-02b9-11e7-8f1d-3c0369fe2c8b.png)
+
