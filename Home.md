@@ -46,3 +46,7 @@ on obtient la configuration suivante:
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23627454/86db5f3a-02b9-11e7-84ed-dc77e68e3c76.png)  
 
+11_ Prénons l'exemple de service produit: la liste des produits apparait comme suit:
+
+![](https://cloud.githubusercontent.com/assets/25416334/23627609/142618b2-02ba-11e7-804a-3843c972e7de.png)
+
