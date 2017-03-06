@@ -6,6 +6,7 @@
 2_Remarque:Notez que le projet est associé à un serveur d’application, ici Tomcat v7.0. Cela est nécessaire. C’est une bonne pratique d’intégrer un serveur d’application Java dans Eclipse avant de créer un projet web dynamique.
 Donnez un nom au projet, ici **travail2** ,régler la version de module web dynamique à **2.5**
 
-![](https://cloud.githubusercontent.com/assets/25416334/23624925/128853e4-02b0-11e7-942b-beac26f8cf8e.png)
+
 3_Cliquer à droite sur le projet et créer un nouveau package , ici nommé **travailpkg2**.
 
+![](https://cloud.githubusercontent.com/assets/25416334/23625681/b36715be-02b2-11e7-9994-7a23d3d2cfda.png)
