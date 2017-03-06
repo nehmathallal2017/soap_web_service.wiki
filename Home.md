@@ -50,3 +50,8 @@ on obtient la configuration suivante:
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23627609/142618b2-02ba-11e7-804a-3843c972e7de.png)
 
+## B-Client
+
+1_De même créer un autre projet nommée **"DemowebserviceClient" **
+2_créer un package et parsuite dans ce package créer un servlet nommée ici **"demcontroller"**
+
