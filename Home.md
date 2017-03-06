@@ -1,5 +1,6 @@
 ###Tutorial Eclipse : création projet web dynamique.
 ###Créez pas à pas un projet web dynamique avec l’environnement de développement Eclipse.
+##     A_Service
 1_A partir d’Eclipse, faire menu File → New → Dynamic Web Project
 ![](http://www.objis.com/formation-java/IMG/png/tuto5-img-1.png)
 
@@ -20,6 +21,8 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 
 * Classe 1:Nommée MMM qui correspond au premier **service** de serveur et qui affiche un message "Présentation soap web service j2EE".
 * Classe 2:Nommée produitws qui correspond au deuxième **service** de serveur  ,responsable de sauvegarder un registre des produits avec leurs prix dans une structre de données ARRAYLIST.
+on obtient la configuration suivante:
+
 
  
 
