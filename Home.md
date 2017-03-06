@@ -28,8 +28,14 @@ on obtient la configuration suivante:
 ![](https://cloud.githubusercontent.com/assets/25416334/23627095/00b89c3e-02b8-11e7-8ed9-dc144204d658.png)
 
 6_**créer le service web:**
+
 ![](https://cloud.githubusercontent.com/assets/25416334/23627034/ba63806e-02b7-11e7-9cb8-b09161124fb6.png)
 
+7_ Configurer le serveur tomcat avec axis2.
+
+![](https://cloud.githubusercontent.com/assets/25416334/23627199/7c5408ba-02b8-11e7-9c89-ace25312ee4e.png)
+
 8_Executer le service sur le serveur comme indique le shéma suivant:
+
 ![](http://www.objis.com/formation-java/IMG/png/tuto5-img-13.png)
 
