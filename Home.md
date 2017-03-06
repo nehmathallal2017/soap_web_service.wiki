@@ -16,7 +16,6 @@ Donnez un nom au projet, ici **travail2** ,régler la version de module web dyna
 4_Cliquez encore sur le bouton Next , l’écran suivant apparaît:
 
 
-
 ![](https://cloud.githubusercontent.com/assets/25416334/23625940/ac9a9728-02b3-11e7-874d-ebdf5bab2a1a.png)
 
 5_ **Aprés avoir créer le package , il faut y créer deux classes :**
@@ -53,5 +52,7 @@ on obtient la configuration suivante:
 ## B-Client
 
 1_De même créer un autre projet nommée **"DemowebserviceClient" **
-2_créer un package et parsuite dans ce package créer un servlet nommée ici **"demcontroller"**
+2_**créer un package et parsuite dans ce package créer un servlet nommée ici ****"demcontroller"**
+
+![](https://cloud.githubusercontent.com/assets/25416334/23627949/5c4aec52-02bb-11e7-95c2-fe72f1abc98e.png)
 
