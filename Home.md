@@ -52,7 +52,9 @@ on obtient la configuration suivante:
 ## B-Client
 
 1_De même créer un autre projet nommée **"DemowebserviceClient" **
-2_**créer un package et parsuite dans ce package créer un servlet nommée ici ****"demcontroller"**
+2_Créer un package et parsuite dans ce package créer un servlet nommée ici "demcontroller"
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23627949/5c4aec52-02bb-11e7-95c2-fe72f1abc98e.png)
+
+3_L'execution finale de projet aboutit à la consommation de deux services MMM et Produit suite à l'appel "call" de la part de client envers le serveur  et parsuite à l'affichage de la page suivante:
 
