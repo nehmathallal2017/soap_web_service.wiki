@@ -58,3 +58,5 @@ on obtient la configuration suivante:
 
 3_L'execution finale de projet aboutit à la consommation de deux services MMM et Produit suite à l'appel "call" de la part de client envers le serveur  et parsuite à l'affichage de la page suivante:
 
+![](https://cloud.githubusercontent.com/assets/25416334/23628402/dd537494-02bc-11e7-9147-97372ef704e0.png)
+
