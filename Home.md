@@ -1,5 +1,18 @@
 ###Tutorial SOAP web service j2EE sur Eclipse jEE : création projet web dynamique.
 ####Créer pas à pas un projet web dynamique avec l’environnement de développement Eclipse.
+tout d'abord: il faut 'installer Apache tomcat : Apache Tomcat® - Apache Tomcat 8 Software Downloads 
+
+https://tomcat.apache.org/download-80.cgi
+
+Apache Axis2 : Apache Axis2 – Releases
+
+ https://axis.apache.org/axis2/java/core/download.html
+
+choisir
+
+http://www.apache.org/dyn/closer.lua/axis/axis2/java/core/1.7.4/axis2-1.7.4-bin.zip
+
+Installer eclipse jEE :Download , Eclipse IDE for Java EE Developers.
 ##     A_Service
 1_A partir d’Eclipse, faire menu File → New → Dynamic Web Project
 ![](http://www.objis.com/formation-java/IMG/png/tuto5-img-1.png)
@@ -59,4 +72,3 @@ on obtient la configuration suivante:
 3_L'execution finale de projet aboutit à la consommation de deux services MMM et Produit suite à l'appel "call" de la part de client envers le serveur  et parsuite à l'affichage de la page suivante:
 
 ![](https://cloud.githubusercontent.com/assets/25416334/23628402/dd537494-02bc-11e7-9147-97372ef704e0.png)
-
